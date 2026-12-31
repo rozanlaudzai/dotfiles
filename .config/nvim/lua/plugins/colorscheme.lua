@@ -11,6 +11,9 @@ return {
           fg = "#80ff9e",
           italic = false,
         }
+        hl.Visual = {
+          bg = "#264F78",
+        }
       end,
     },
   },
