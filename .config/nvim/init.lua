@@ -12,3 +12,6 @@ vim.opt.softtabstop = 4
 vim.opt.wrap = true
 vim.opt.linebreak = true
 vim.opt.breakindent = true
+
+-- Disable current-line highlight
+vim.opt.cursorline = false
